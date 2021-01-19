@@ -1,1 +1,1 @@
-- [  ] Random Variables
+- [ ] Random Variables
