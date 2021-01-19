@@ -1,0 +1,13 @@
+- [ ] Elementary Data Structures
+    - [ ] Stack
+    - [ ] (Singly and Doubly) Linked Lists
+    - [ ] Queue
+- [ ] Dictionaries (a.k.a. Maps, Associative Arrays, ...)
+- [ ] Tree Data Structures
+    - [ ] Heaps
+        - [ ] Priority Queues
+    - [ ] Binary Search Trees
+    - [ ] Balanced Binary Search Trees (AVL Trees)
+    - [ ] Red-Black Trees
+- [ ] Graphs 
+    - [  ] Adjacency List
