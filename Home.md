@@ -1,4 +1,4 @@
-# Welcome to the the-open-data-science-bootcamp wiki!
+# Welcome to the Open Data Science Bootcamp Wiki!
 
 ### This wiki provides additional documentation for The Open Data Science Bootcamp.
 
