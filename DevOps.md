@@ -1,0 +1,9 @@
+- [ ] Bash Scripting
+- [ ] Container Management
+    - [ ] Docker
+- [ ] Workflow Automation
+    - [ ] CI/CD
+        - [ ] Jenkins
+        - [ ] Circle CI
+    - [ ] GitHub Actions
+- [ ] Kubernetes
