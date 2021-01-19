@@ -10,4 +10,4 @@
     - [ ] Balanced Binary Search Trees (AVL Trees)
     - [ ] Red-Black Trees
 - [ ] Graphs 
-    - [  ] Adjacency List
+    - [ ] Adjacency List
