@@ -1,0 +1,6 @@
+- [ ] Supervised Learning
+    - [ ] Classification
+    - [ ] Regression
+- [ ] Unsupervised Learning
+    - [ ] Clustering
+        - [ ] K-Means Clustering
