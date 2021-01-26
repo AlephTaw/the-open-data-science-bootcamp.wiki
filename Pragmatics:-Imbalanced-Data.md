@@ -1,4 +1,4 @@
-Topics:
+# Topics:
 
 Metrics
 * Probability Threshold Sensitive
@@ -14,3 +14,8 @@ Sampling Techniques
 Ensemble Methods
 Cost Sensitive Techniques
 Probability Tuning
+
+
+
+### Asides:
+* Baseline Models - for detection (just predict all labels = the majority task).
