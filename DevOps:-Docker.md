@@ -30,3 +30,24 @@ Creating and Using Containers:
 * Learn common container management commands
 * Learn Docker networking basics
 ** Requirements: Have latest Docker installed
+
+* Checking docker installation
+  - docker --version (verified sli can talk to engine)
+  - docker info (most config values of the engine)
+  - docker (Yeilds a list of commands that can be used with docker, but not all of them. To organize them, use management commands)
+    - 'docker container run' vs the old 'docker run' -> docker management_command subcommand
+* Nginx webserver
+* Image vs Containers
+  - Image - is the binaries, libraries, and source code for the application that we want to run
+  - Container - is a running instance of an image running as process
+  - Image Registries - are for containers what git is for source code, most popular is DockerHub
+* run/stop/remove
+* container logs and processes
+
+docker container run --publish 80:80 nginxyo
+1. look for the latest docker image of 'nginx' from DockerHub and downloads it
+2. Started a new container from that image
+3. Opened port 80 on the host IP
+4. Routes that trafic to the contrain IP, port 80
+** Note: You'll get a "bind" error if the left number (host port) is being used by anything else, even another container. You can use any port you want on the left, like 8080:90 or 888:90, then use localhost:888 when testing
+ 
