@@ -50,4 +50,15 @@ docker container run --publish 80:80 nginxyo
 3. Opened port 80 on the host IP
 4. Routes that trafic to the contrain IP, port 80
 ** Note: You'll get a "bind" error if the left number (host port) is being used by anything else, even another container. You can use any port you want on the left, like 8080:90 or 888:90, then use localhost:888 when testing
- 
+
+docker container run --publish 80>80 --detach nginx (detach tells docker to run a container in the background, and it returns the unique container id. Everytime you run another container, you get a unique container id.)
+
+docker container ls
+docker container stop container_id
+  - (only need enough of the container id to yeild an unique id string)
+container id is unique and created for us, the name is also required to be unique. Unless specified the names are generated randomly from adjectives and notable hackers/scientists.
+docker container run --publish 80:80 --detacj --name webhost nginx
+docker container logs webhost
+docker container top CONTAINER
+docker container --help
+
