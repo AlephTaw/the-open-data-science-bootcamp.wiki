@@ -1,3 +1,5 @@
+Docker - System Level Virtualization
+
 Docker Config:
 
 Add and remove user from docker group (note: Admits an exploit for gaining root access, not recommended outside of sandbox environments.)
@@ -57,8 +59,24 @@ docker container ls
 docker container stop container_id
   - (only need enough of the container id to yeild an unique id string)
 container id is unique and created for us, the name is also required to be unique. Unless specified the names are generated randomly from adjectives and notable hackers/scientists.
-docker container run --publish 80:80 --detacj --name webhost nginx
+docker container run --publish 80:80 --detach --name webhost nginx
 docker container logs webhost
 docker container top CONTAINER
 docker container --help
+
+docker container run (always starts a new container)
+docker container start (to start an existing stopped one)
+
+docker container rm container_id
+docker container rm -f container_id
+docker container ls -a
+
+What happens when your run 'docker container run'
+1. Looks for that image locally in the image cache, doesn't find anything
+2. Then looks in remote image (defaults to Docker Hub)
+3. Downloads the altest version (nginx:latest by defualt)
+4. Creates a necontainer based on that image and prepares to start
+5. gives it a virtual IP on a private network inside docker engine
+6. Opens up port 80 on host and forwards to port 80 in container
+
 
